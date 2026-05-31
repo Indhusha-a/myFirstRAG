@@ -1,0 +1,75 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Vector Store & Cache (IMPORTANT for RAG projects)
+faiss_store/
+data/vector_store/
+*.faiss
+*.index
+*.pkl
+*.db
+*.sqlite3
+chroma.sqlite3
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# Project Specific (Large data files)
+data/pdf/
+data/text_files/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+Thumbs.db
+.DS_Store
+*.tmp
+
+# Project Metadata
+.python-version
+*.log
+*.bak
+.cache/
+node_modules/
